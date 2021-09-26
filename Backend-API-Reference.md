@@ -2,8 +2,8 @@
 
 ## List of Classes
 
-- [Email]()
-- [SMTPClass]()
+- [Email](https://github.com/fabiankachlock/zwoo/wiki/Backend-API-Reference#email)
+- [SMTPClass](https://github.com/fabiankachlock/zwoo/wiki/Backend-API-Reference#smtpclass)
 
 ## Email
 ### Properties
@@ -41,3 +41,28 @@ void       | AddLine(std::string line)
 ### Methods Description
 ####  AddLine(std::string line)
 > Adds a Line to the message
+
+## SMTPClass
+### Properties
+
+type        | name
+------------|------------------------
+std::string | m_username
+std::string | m_password
+
+### Methods
+
+return type| method name
+-----------|---------------------------------------------------------
+int        | SendEmail(Email email)
+
+### Property Description
+#### m_username
+> Gmail Username
+
+#### m_password
+> Gmail Password
+
+### Methods Description
+####  SendEmail(Email email)
+> Send Email over gmail SMTP Server
