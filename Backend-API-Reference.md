@@ -1,3 +1,8 @@
+Everything related to backend class parameters and method
+
+Namespaces:
+- [Authentication](https://github.com/fabiankachlock/zwoo/wiki/Backend-API-Reference#authentication)
+
 # Authentication
 
 ## List of Classes
