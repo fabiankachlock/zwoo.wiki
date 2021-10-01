@@ -3,6 +3,11 @@ Everything related to backend class parameters and method
 Namespaces:
 - [Authentication](https://github.com/fabiankachlock/zwoo/wiki/Backend-API-Reference#authentication)
 
+Classes:
+- [Queue](https://github.com/fabiankachlock/zwoo/wiki/Backend-API-Reference#queue)
+
+## Queue
+
 # Authentication
 
 ## List of Classes
