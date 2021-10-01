@@ -7,6 +7,28 @@ Classes:
 - [Queue](https://github.com/fabiankachlock/zwoo/wiki/Backend-API-Reference#queue)
 
 ## Queue
+**#include "utils/Queue.h"**
+
+Simple Multithread Queue Implementation
+T is the class the Queue should queue
+
+### Methods
+
+return type      | method name
+-----------------|-------------------------------
+std::optional<T> | pop()
+std::optional<T> | peek()
+std::optional<T> | push(const T &item)
+
+### Methods Description
+####  pop()
+> pops (returns and deletes) the first element of the queue or if no element is available returns nothing 
+
+####  peek()
+> peeks the first element of the queue or if no element is available returns nothing
+
+####  push(const T &item)
+> pushes item at the end of the queue
 
 # Authentication
 
