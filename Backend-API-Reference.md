@@ -38,7 +38,7 @@ std::optional<T> | push(const T &item)
 - [SMTPClass](https://github.com/fabiankachlock/zwoo/wiki/Backend-API-Reference#smtpclass)
 
 ## Email
-**#include "Authentication/SMTPClient**
+**#include "Authentication/SMTPClient.h**
 ### Properties
 
 type        | name
@@ -76,7 +76,7 @@ void       | AddLine(std::string line)
 > Adds a Line to the message
 
 ## SMTPClass
-**#include "Authentication/SMTPClient**
+**#include "Authentication/SMTPClient.h**
 ### Properties
 
 type        | name
