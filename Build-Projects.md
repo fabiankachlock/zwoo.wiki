@@ -4,15 +4,14 @@ currently only builds on Linux are Tested and work
 ## Dependencies
 
 - [cmake](https://cmake.org/)
-- [libcurl](https://curl.se/)
-- [mongocxx](http://mongocxx.org/mongocxx-v3/installation/)
-- libbson (installed with mongocxx)
+- [conan](https://conan.io/)
 
 ## Compile and Run
 
 ```
+conan install .. -s compiler.libcxx=libstdc++11 --build
 cmake .
-./BuildRun.sh
+make -j$(nproc)
 ```
 # Frontend
 
